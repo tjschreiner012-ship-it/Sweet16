@@ -3,23 +3,25 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" content="#8d4de8" />
+  <meta name="theme-color" content="#7a1738" />
   <title>Lylliana's Sweet 16 Planner</title>
   <style>
     :root {
-      --bg: #f8f4ff;
-      --card: rgba(255,255,255,.94);
-      --ink: #251a33;
-      --muted: #756a80;
-      --purple: #8d4de8;
-      --purple-dark: #6b2fc8;
-      --pink: #ff6fae;
-      --gold: #d9a62e;
-      --green: #29a36a;
-      --red: #d94f64;
-      --matt: #725b44;
-      --line: #e9def5;
-      --shadow: 0 12px 34px rgba(69, 35, 110, .12);
+      --bg: #fff4f7;
+      --card: rgba(255,255,255,.95);
+      --ink: #191216;
+      --muted: #76666d;
+      --purple: #c62467;
+      --purple-dark: #7a1738;
+      --pink: #f06a9d;
+      --burgundy: #7a1738;
+      --black: #171216;
+      --gold: #c79a36;
+      --green: #25865d;
+      --red: #c53052;
+      --matt: #171216;
+      --line: #efd9e1;
+      --shadow: 0 12px 34px rgba(89, 20, 48, .13);
       --radius: 20px;
     }
 
@@ -30,9 +32,9 @@
       min-height: 100vh;
       color: var(--ink);
       background:
-        radial-gradient(circle at 10% -5%, rgba(255,111,174,.20), transparent 34%),
-        radial-gradient(circle at 95% 0%, rgba(141,77,232,.24), transparent 38%),
-        var(--bg);
+        radial-gradient(circle at 8% -5%, rgba(240,106,157,.24), transparent 34%),
+        radial-gradient(circle at 95% 0%, rgba(122,23,56,.22), transparent 39%),
+        linear-gradient(180deg, #fff8fa 0%, var(--bg) 60%, #f9e7ed 100%);
       font-family: ui-rounded, "SF Pro Rounded", "Avenir Next", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       padding-bottom: calc(86px + env(safe-area-inset-bottom));
     }
@@ -55,7 +57,7 @@
 
     .eyebrow {
       margin: 0 0 4px;
-      color: var(--purple-dark);
+      color: var(--burgundy);
       font-size: .76rem;
       font-weight: 900;
       letter-spacing: .13em;
@@ -67,15 +69,15 @@
 
     .date-pill-row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; }
     .date-pill {
-      border: 1px solid rgba(141,77,232,.16);
+      border: 1px solid rgba(122,23,56,.16);
       background: rgba(255,255,255,.72);
       border-radius: 999px;
       padding: 8px 11px;
       font-size: .84rem;
       font-weight: 800;
-      box-shadow: 0 6px 15px rgba(69,35,110,.06);
+      box-shadow: 0 6px 15px rgba(89,20,48,.07);
     }
-    .date-pill.party { color: white; border: 0; background: linear-gradient(135deg, var(--purple), var(--pink)); }
+    .date-pill.party { color: white; border: 0; background: linear-gradient(135deg, var(--burgundy), var(--pink)); }
 
     .top-actions { display: flex; gap: 9px; margin-top: 14px; }
     .btn {
@@ -86,11 +88,11 @@
       cursor: pointer;
       background: white;
       color: var(--ink);
-      box-shadow: 0 7px 18px rgba(69,35,110,.10);
+      box-shadow: 0 7px 18px rgba(89,20,48,.11);
     }
     .btn:active { transform: translateY(1px) scale(.995); }
-    .btn.primary { color: white; background: linear-gradient(135deg, var(--purple), var(--purple-dark)); }
-    .btn.soft { background: #f2eafd; color: var(--purple-dark); box-shadow: none; }
+    .btn.primary { color: white; background: linear-gradient(135deg, var(--burgundy), var(--black)); }
+    .btn.soft { background: #f9e5ec; color: var(--burgundy); box-shadow: none; }
     .btn.danger { background: #fff0f3; color: var(--red); box-shadow: none; }
     .btn.small { padding: 8px 10px; border-radius: 11px; font-size: .82rem; }
     .btn.grow { flex: 1; }
@@ -102,7 +104,7 @@
 
     .card {
       background: var(--card);
-      border: 1px solid rgba(123,77,171,.10);
+      border: 1px solid rgba(122,23,56,.10);
       box-shadow: var(--shadow);
       border-radius: var(--radius);
       padding: 16px;
@@ -111,7 +113,7 @@
     }
 
     .hero-card {
-      background: linear-gradient(135deg, rgba(141,77,232,.96), rgba(255,111,174,.94));
+      background: linear-gradient(135deg, rgba(23,18,22,.98), rgba(122,23,56,.97) 56%, rgba(240,106,157,.94));
       color: white;
       border: 0;
       overflow: hidden;
@@ -131,7 +133,7 @@
     .hero-sub { margin: 5px 0 0; opacity: .9; font-weight: 700; position: relative; z-index: 1; }
 
     .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; margin-top: 14px; position: relative; z-index: 1; }
-    .stat { background: rgba(255,255,255,.18); border: 1px solid rgba(255,255,255,.22); padding: 11px 8px; border-radius: 15px; text-align: center; }
+    .stat { background: rgba(255,255,255,.18); border: 1px solid rgba(255,255,255,.24); padding: 11px 8px; border-radius: 15px; text-align: center; }
     .stat strong { display: block; font-size: 1.25rem; }
     .stat span { display: block; margin-top: 2px; font-size: .72rem; font-weight: 800; opacity: .88; }
 
@@ -149,16 +151,16 @@
       text-align: center;
       cursor: pointer;
     }
-    .day-card.active { color: white; background: linear-gradient(145deg, var(--purple), var(--purple-dark)); border-color: transparent; }
-    .day-card.birthday:not(.active) { background: #fff0f7; border-color: #ffc5dd; }
+    .day-card.active { color: white; background: linear-gradient(145deg, var(--burgundy), var(--black)); border-color: transparent; }
+    .day-card.birthday:not(.active) { background: #ffeaf2; border-color: #f2aec8; }
     .day-card.party:not(.active) { background: #fff8e6; border-color: #f3d88d; }
     .day-card .dow { font-size: .67rem; font-weight: 950; text-transform: uppercase; letter-spacing: .05em; }
     .day-card .num { display: block; font-size: 1.22rem; font-weight: 950; margin: 3px 0; }
     .day-card .badge { font-size: .62rem; font-weight: 900; white-space: nowrap; }
 
     .progress-wrap { margin: 12px 0 4px; }
-    .progress-line { height: 9px; border-radius: 999px; background: #eee6f6; overflow: hidden; }
-    .progress-bar { height: 100%; width: 0; background: linear-gradient(90deg, var(--purple), var(--pink)); transition: width .25s ease; }
+    .progress-line { height: 9px; border-radius: 999px; background: #f0dce4; overflow: hidden; }
+    .progress-bar { height: 100%; width: 0; background: linear-gradient(90deg, var(--burgundy), var(--pink)); transition: width .25s ease; }
     .progress-copy { display: flex; justify-content: space-between; color: var(--muted); font-size: .78rem; font-weight: 800; margin-top: 6px; }
 
     .task-list, .expense-list { display: grid; gap: 9px; }
@@ -179,7 +181,7 @@
     .check {
       width: 27px; height: 27px;
       border-radius: 9px;
-      border: 2px solid #d8cae8;
+      border: 2px solid #e5c5d1;
       background: white;
       display: grid;
       place-items: center;
@@ -189,7 +191,7 @@
     .task.done .check { background: var(--green); color: white; border-color: var(--green); }
     .task-name { font-weight: 900; line-height: 1.25; }
     .meta { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 6px; }
-    .mini-pill { padding: 4px 7px; border-radius: 999px; background: #f5f0fa; color: #665876; font-size: .69rem; font-weight: 850; }
+    .mini-pill { padding: 4px 7px; border-radius: 999px; background: #f9edf1; color: #6d4b58; font-size: .69rem; font-weight: 850; }
     .mini-pill.budget { background: #fff6d9; color: #7b5d08; }
     .mini-pill.high { background: #fff0f3; color: var(--red); }
     .task-notes { margin-top: 6px; color: var(--muted); font-size: .78rem; line-height: 1.35; }
@@ -197,7 +199,7 @@
 
     .summary-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
     .summary-box { background: white; border: 1px solid var(--line); border-radius: 16px; padding: 13px; }
-    .summary-box.main { grid-column: 1 / -1; background: linear-gradient(135deg, #2f2040, #513474); color: white; border: 0; }
+    .summary-box.main { grid-column: 1 / -1; background: linear-gradient(135deg, var(--black), var(--burgundy)); color: white; border: 0; }
     .summary-label { color: var(--muted); font-size: .74rem; font-weight: 850; }
     .summary-box.main .summary-label { color: rgba(255,255,255,.72); }
     .summary-value { margin-top: 3px; font-size: 1.42rem; font-weight: 1000; letter-spacing: -.02em; }
@@ -218,7 +220,7 @@
     .expense-amount { font-weight: 1000; font-size: 1.08rem; text-align: right; }
     .expense-amount.tbd { color: var(--gold); }
     .payer { margin-top: 5px; font-size: .72rem; font-weight: 900; }
-    .payer.kayla { color: var(--purple-dark); }
+    .payer.kayla { color: var(--burgundy); }
     .payer.matt { color: var(--matt); }
     .linked { margin-top: 5px; font-size: .68rem; color: var(--muted); font-weight: 750; }
 
@@ -228,18 +230,18 @@
     .field label { display: block; font-size: .74rem; font-weight: 900; margin: 0 0 5px 2px; color: #574b62; }
     .input, .select, textarea {
       width: 100%;
-      border: 1px solid #ded1eb;
+      border: 1px solid #e7cdd7;
       background: #fff;
       color: var(--ink);
       border-radius: 13px;
       padding: 12px 12px;
       outline: none;
     }
-    .input:focus, .select:focus, textarea:focus { border-color: var(--purple); box-shadow: 0 0 0 3px rgba(141,77,232,.10); }
+    .input:focus, .select:focus, textarea:focus { border-color: var(--purple); box-shadow: 0 0 0 3px rgba(198,36,103,.11); }
     textarea { min-height: 78px; resize: vertical; }
     .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
 
-    .toggle-row { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; }
+    .toggle-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; }
     .toggle-btn {
       border: 1px solid var(--line);
       background: white;
@@ -250,6 +252,80 @@
     }
     .toggle-btn.active { color: white; border-color: transparent; background: var(--purple); }
     .toggle-btn.matt.active { background: var(--matt); }
+    .toggle-btn.both.active { background: linear-gradient(135deg, var(--burgundy), var(--black)); }
+
+    .split-fields {
+      margin-top: 10px;
+      padding: 12px;
+      border: 1px dashed #dcaabd;
+      border-radius: 15px;
+      background: #fff7fa;
+    }
+    .split-preview {
+      margin-top: 8px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: var(--black);
+      color: white;
+      font-size: .8rem;
+      font-weight: 850;
+      line-height: 1.4;
+    }
+    .split-preview strong { color: #ff9abe; }
+    .payer.both { color: var(--burgundy); }
+
+    .packing-list { display: grid; gap: 8px; }
+    .packing-item {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: center;
+      gap: 9px;
+      padding: 11px 12px;
+      border: 1px solid var(--line);
+      border-radius: 15px;
+      background: white;
+    }
+    .packing-name { font-weight: 900; }
+    .packing-actions { display: flex; align-items: center; gap: 3px; }
+    .pack-btn {
+      border: 0;
+      border-radius: 11px;
+      padding: 8px 10px;
+      background: #f7dce6;
+      color: var(--burgundy);
+      font-weight: 900;
+      cursor: pointer;
+    }
+    .packed-drawer {
+      margin-top: 10px;
+      border: 1px solid var(--line);
+      border-radius: 15px;
+      overflow: hidden;
+      background: #fff;
+    }
+    .packed-drawer summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 11px 12px;
+      font-size: .82rem;
+      font-weight: 900;
+      color: var(--muted);
+    }
+    .packed-drawer summary::-webkit-details-marker { display: none; }
+    .packed-drawer[open] summary { border-bottom: 1px solid var(--line); }
+    .packed-list { display: grid; gap: 7px; padding: 10px; }
+    .packed-item {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 10px;
+      border-radius: 12px;
+      background: #f8eef2;
+      color: #75636a;
+    }
+    .packed-item .packing-name { text-decoration: line-through; }
+
 
     .switch-line {
       display: flex;
@@ -257,15 +333,15 @@
       justify-content: space-between;
       gap: 12px;
       padding: 11px 12px;
-      background: #f8f3fd;
-      border: 1px solid #eadff5;
+      background: #fff0f5;
+      border: 1px solid #efd5df;
       border-radius: 14px;
     }
     .switch-copy strong { display: block; font-size: .88rem; }
     .switch-copy small { display: block; margin-top: 2px; color: var(--muted); font-weight: 650; }
     .switch { position: relative; width: 48px; height: 28px; flex: 0 0 auto; }
     .switch input { opacity: 0; width: 0; height: 0; }
-    .slider { position: absolute; inset: 0; border-radius: 999px; background: #cfc3da; cursor: pointer; transition: .2s; }
+    .slider { position: absolute; inset: 0; border-radius: 999px; background: #d9bcc7; cursor: pointer; transition: .2s; }
     .slider::before { content: ""; position: absolute; width: 22px; height: 22px; left: 3px; top: 3px; border-radius: 50%; background: white; transition: .2s; box-shadow: 0 2px 6px rgba(0,0,0,.18); }
     .switch input:checked + .slider { background: var(--purple); }
     .switch input:checked + .slider::before { transform: translateX(20px); }
@@ -279,8 +355,8 @@
       right: 0;
       z-index: 20;
       padding: 9px 12px calc(9px + env(safe-area-inset-bottom));
-      background: rgba(249,246,252,.88);
-      border-top: 1px solid rgba(95,53,126,.10);
+      background: rgba(255,247,250,.9);
+      border-top: 1px solid rgba(122,23,56,.12);
       backdrop-filter: blur(18px);
     }
     .nav-inner { width: min(570px, 100%); margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
@@ -293,7 +369,7 @@
       font-weight: 900;
       cursor: pointer;
     }
-    .nav-btn.active { background: white; color: var(--purple-dark); box-shadow: 0 7px 20px rgba(70,38,103,.12); }
+    .nav-btn.active { background: white; color: var(--burgundy); box-shadow: 0 7px 20px rgba(89,20,48,.13); }
     .nav-btn span { display: block; font-size: 1.15rem; margin-bottom: 1px; }
 
     .toast {
@@ -304,7 +380,7 @@
       width: max-content;
       max-width: calc(100% - 28px);
       color: white;
-      background: #2d2435;
+      background: var(--black);
       padding: 10px 14px;
       border-radius: 999px;
       font-weight: 800;
@@ -330,7 +406,7 @@
       body { background: white; color: #111; padding: 0; font-family: Arial, sans-serif; }
       header, main, .bottom-nav, .toast { display: none !important; }
       .print-report { display: block !important; }
-      .print-title { text-align: center; border-bottom: 3px solid #8d4de8; padding-bottom: 10px; margin-bottom: 14px; }
+      .print-title { text-align: center; border-bottom: 3px solid #7a1738; padding-bottom: 10px; margin-bottom: 14px; }
       .print-title h1 { font-size: 25px; margin: 0; }
       .print-title p { margin: 4px 0 0; color: #555; }
       .print-summary { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 12px 0 18px; }
@@ -341,7 +417,7 @@
       .print-section h2 { font-size: 17px; border-bottom: 1px solid #ccc; padding-bottom: 4px; }
       .print-table { width: 100%; border-collapse: collapse; font-size: 11px; }
       .print-table th, .print-table td { border: 1px solid #ccc; padding: 6px; text-align: left; vertical-align: top; }
-      .print-table th { background: #f2ecf8; }
+      .print-table th { background: #f8e6ed; }
       .print-done { text-decoration: line-through; color: #777; }
       .print-footer { margin-top: 18px; font-size: 9px; color: #777; text-align: center; }
     }
@@ -424,9 +500,11 @@
                 <label class="switch"><input type="checkbox" id="taskAddBudget" /><span class="slider"></span></label>
               </div>
               <div id="taskBudgetFields" style="display:none">
-                <div class="two-col">
-                  <div class="field"><label for="taskCost">Cost</label><input class="input" id="taskCost" type="number" step="0.01" min="0" placeholder="Leave blank for TBD" /></div>
-                  <div class="field"><label>Who is paying?</label><div class="toggle-row"><button type="button" class="toggle-btn task-payer active" data-value="Kayla">Kayla</button><button type="button" class="toggle-btn matt task-payer" data-value="Matt">Matt 🙄</button></div></div>
+                <div class="field"><label for="taskCost">Total cost</label><input class="input" id="taskCost" type="number" step="0.01" min="0" placeholder="Leave blank for TBD" /></div>
+                <div class="field"><label>Who is paying?</label><div class="toggle-row"><button type="button" class="toggle-btn task-payer active" data-value="Kayla">Kayla</button><button type="button" class="toggle-btn matt task-payer" data-value="Matt">Matt 🙄</button><button type="button" class="toggle-btn both task-payer" data-value="Both">Both</button></div></div>
+                <div class="split-fields" id="taskSplitFields" style="display:none">
+                  <div class="field"><label for="taskKaylaAmount">Kayla paid</label><input class="input" id="taskKaylaAmount" type="number" step="0.01" min="0" placeholder="Enter Kayla's exact amount" /></div>
+                  <div class="split-preview" id="taskSplitPreview">Enter the total and Kayla's amount. Matt's remainder will calculate automatically.</div>
                 </div>
               </div>
               <div class="form-actions"><button type="button" class="btn grow" id="cancelTask">Cancel</button><button class="btn primary grow" type="submit">Save task</button></div>
@@ -434,6 +512,25 @@
           </div>
 
           <div class="task-list" id="taskList"></div>
+        </div>
+
+        <div class="card">
+          <div class="section-head">
+            <div><h2>Pack for Friday</h2><p>Tap “Pack it” and it disappears from the active list.</p></div>
+            <button class="btn primary small" id="showPackingForm">＋ Add</button>
+          </div>
+          <div class="form-panel" id="packingFormPanel">
+            <form class="form-grid" id="packingForm">
+              <input type="hidden" id="packingEditId" />
+              <div class="field"><label for="packingName">Bring to the venue</label><input class="input" id="packingName" placeholder="What needs to come Friday?" required /></div>
+              <div class="form-actions"><button type="button" class="btn grow" id="cancelPacking">Cancel</button><button class="btn primary grow" type="submit">Save item</button></div>
+            </form>
+          </div>
+          <div class="packing-list" id="packingList"></div>
+          <details class="packed-drawer" id="packedDrawer">
+            <summary id="packedSummary">Already packed (0)</summary>
+            <div class="packed-list" id="packedList"></div>
+          </details>
         </div>
       </section>
 
@@ -443,7 +540,7 @@
           <div class="summary-grid">
             <div class="summary-box main"><div class="summary-label">TOTAL ENTERED</div><div class="summary-value" id="totalSpent">$0.00</div><div class="summary-note">TBD items are not included yet.</div></div>
             <div class="summary-box"><div class="summary-label">KAYLA PAID</div><div class="summary-value" id="kaylaTotal">$0.00</div><div class="summary-note">Queen of getting it done 👑</div></div>
-            <div class="summary-box"><div class="summary-label">MATT'S TAB</div><div class="summary-value" id="mattTotal">$0.00</div><div class="summary-note">A rare documented contribution 🙄</div></div>
+            <div class="summary-box"><div class="summary-label">MATT’S TAB</div><div class="summary-value" id="mattTotal">$0.00</div><div class="summary-note">Receipts, because apparently we need proof 🙄</div></div>
             <div class="summary-box"><div class="summary-label">COSTS TBD</div><div class="summary-value" id="tbdCount">0</div><div class="summary-note">Tap any cost to update it.</div></div>
           </div>
         </div>
@@ -453,10 +550,14 @@
             <input type="hidden" id="expenseEditId" />
             <div class="field"><label for="expenseName">Cost / item</label><input class="input" id="expenseName" placeholder="Venue, DJ, decorations..." required /></div>
             <div class="two-col">
-              <div class="field"><label for="expenseAmount">Amount</label><input class="input" id="expenseAmount" type="number" min="0" step="0.01" placeholder="Leave blank for TBD" /></div>
+              <div class="field"><label for="expenseAmount">Total amount</label><input class="input" id="expenseAmount" type="number" min="0" step="0.01" placeholder="Leave blank for TBD" /></div>
               <div class="field"><label for="expenseDate">Date (optional)</label><input class="input" id="expenseDate" type="date" /></div>
             </div>
-            <div class="field"><label>Who is paying?</label><div class="toggle-row"><button type="button" class="toggle-btn expense-payer active" data-value="Kayla">Kayla</button><button type="button" class="toggle-btn matt expense-payer" data-value="Matt">Matt 🙄</button></div></div>
+            <div class="field"><label>Who is paying?</label><div class="toggle-row"><button type="button" class="toggle-btn expense-payer active" data-value="Kayla">Kayla</button><button type="button" class="toggle-btn matt expense-payer" data-value="Matt">Matt 🙄</button><button type="button" class="toggle-btn both expense-payer" data-value="Both">Both</button></div></div>
+            <div class="split-fields" id="expenseSplitFields" style="display:none">
+              <div class="field"><label for="expenseKaylaAmount">Kayla paid</label><input class="input" id="expenseKaylaAmount" type="number" min="0" step="0.01" placeholder="Enter Kayla's exact amount" /></div>
+              <div class="split-preview" id="expenseSplitPreview">Enter the total and Kayla's amount. Matt's remainder will calculate automatically.</div>
+            </div>
             <div class="field"><label for="expenseNotes">Notes (optional)</label><textarea id="expenseNotes" placeholder="Deposit, final payment, cash, Venmo, etc."></textarea></div>
             <div class="form-actions"><button type="button" class="btn grow" id="cancelExpense">Cancel</button><button class="btn primary grow" type="submit">Save cost</button></div>
           </form>
@@ -505,9 +606,11 @@
 
   const defaultExpenses = [
     'Venue', 'Photographer', 'DJ', 'Baker', 'Dress', 'Decor', 'Hair', 'Nails'
-  ].map(name => ({ id: cryptoId(), name, amount: null, payer: 'Kayla', date: '', notes: '', taskId: null }));
+  ].map(name => ({ id: cryptoId(), name, amount: null, payer: 'Kayla', kaylaAmount: null, date: '', notes: '', taskId: null }));
 
-  // Link the two beauty tasks to the matching TBD budget items.
+  const defaultPacking = ['Dress','Shoes','Jewelry','Makeup','Hair spray','Bobby pins','Candles','Backdrop']
+    .map(name => ({ id: cryptoId(), name, packed: false }));
+
   const hairTask = defaultTasks.find(t => t.name === "Lylli's hair");
   const toesTask = defaultTasks.find(t => t.name === "Lylli's toes");
   const hairExpense = defaultExpenses.find(e => e.name === 'Hair');
@@ -528,12 +631,27 @@
     return (crypto.randomUUID ? crypto.randomUUID() : 'id-' + Date.now() + '-' + Math.random().toString(16).slice(2));
   }
 
+  function normalizeExpense(e) {
+    const payer = ['Kayla','Matt','Both'].includes(e.payer) ? e.payer : 'Kayla';
+    const amount = e.amount === '' || e.amount == null ? null : Number(e.amount);
+    let kaylaAmount = e.kaylaAmount === '' || e.kaylaAmount == null ? null : Number(e.kaylaAmount);
+    if (payer !== 'Both') kaylaAmount = null;
+    if (payer === 'Both' && amount != null && kaylaAmount != null) kaylaAmount = Math.min(Math.max(kaylaAmount, 0), amount);
+    return { ...e, payer, amount, kaylaAmount };
+  }
+
   function loadState() {
     try {
       const saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
-      if (saved && Array.isArray(saved.tasks) && Array.isArray(saved.expenses)) return saved;
+      if (saved && Array.isArray(saved.tasks) && Array.isArray(saved.expenses)) {
+        return {
+          tasks: saved.tasks,
+          expenses: saved.expenses.map(normalizeExpense),
+          packing: Array.isArray(saved.packing) ? saved.packing : defaultPacking
+        };
+      }
     } catch (e) {}
-    return { tasks: defaultTasks, expenses: defaultExpenses };
+    return { tasks: defaultTasks, expenses: defaultExpenses, packing: defaultPacking };
   }
 
   function saveState(message) {
@@ -552,6 +670,16 @@
     const d = new Date();
     const offset = d.getTimezoneOffset();
     return new Date(d.getTime() - offset * 60000).toISOString().slice(0,10);
+  }
+
+  function expenseShares(e) {
+    if (e.amount == null || e.amount === '') return { total: null, kayla: null, matt: null };
+    const total = Number(e.amount);
+    if (e.payer === 'Kayla') return { total, kayla: total, matt: 0 };
+    if (e.payer === 'Matt') return { total, kayla: 0, matt: total };
+    if (e.kaylaAmount == null || e.kaylaAmount === '') return { total, kayla: null, matt: null };
+    const kayla = Math.min(Math.max(Number(e.kaylaAmount), 0), total);
+    return { total, kayla, matt: Math.max(total - kayla, 0) };
   }
 
   function renderCountdown() {
@@ -573,6 +701,17 @@
     document.querySelectorAll('[data-day]').forEach(btn => btn.addEventListener('click', () => { selectedDay = btn.dataset.day; renderTasks(); renderCalendar(); }));
   }
 
+  function budgetPill(exp) {
+    if (!exp) return '';
+    const shares = expenseShares(exp);
+    if (shares.total == null) return '💸 TBD';
+    if (exp.payer === 'Both') {
+      if (shares.kayla == null) return `💸 ${money(shares.total)} · Split TBD`;
+      return `💸 ${money(shares.total)} · K ${money(shares.kayla)} / M ${money(shares.matt)}`;
+    }
+    return `💸 ${money(shares.total)} · ${exp.payer === 'Matt' ? 'Matt 🙄' : 'Kayla'}`;
+  }
+
   function renderTasks() {
     const filtered = state.tasks.filter(t => !selectedDay || t.date === selectedDay).sort((a,b) => Number(a.done)-Number(b.done) || (a.date||'9999').localeCompare(b.date||'9999') || (a.time||'99:99').localeCompare(b.time||'99:99'));
     $('taskFilterLabel').textContent = selectedDay ? `Tasks for ${prettyDate(selectedDay)}` : 'Everything Kayla is handling';
@@ -586,7 +725,7 @@
             ${t.date ? `<span class="mini-pill">📅 ${escapeHtml(prettyDate(t.date))}</span>` : '<span class="mini-pill">📅 Date not set</span>'}
             ${t.time ? `<span class="mini-pill">🕒 ${escapeHtml(formatTime(t.time))}</span>` : ''}
             ${t.priority === 'high' ? '<span class="mini-pill high">🔥 High priority</span>' : ''}
-            ${exp ? `<span class="mini-pill budget">💸 ${exp.amount == null ? 'TBD' : money(exp.amount)} · ${escapeHtml(exp.payer === 'Matt' ? 'Matt 🙄' : 'Kayla')}</span>` : ''}
+            ${exp ? `<span class="mini-pill budget">${escapeHtml(budgetPill(exp))}</span>` : ''}
           </div>
           ${t.notes ? `<div class="task-notes">${escapeHtml(t.notes)}</div>` : ''}
         </div>
@@ -611,11 +750,32 @@
     document.querySelectorAll('[data-delete-task]').forEach(b => b.onclick = () => deleteTask(b.dataset.deleteTask));
   }
 
+  function renderPacking() {
+    const active = state.packing.filter(i => !i.packed);
+    const packed = state.packing.filter(i => i.packed);
+    $('packingList').innerHTML = active.length ? active.map(i => `<div class="packing-item">
+      <div class="packing-name">${escapeHtml(i.name)}</div>
+      <div class="packing-actions"><button class="pack-btn" data-pack-item="${i.id}">Pack it</button><button class="icon-btn" data-edit-pack="${i.id}" aria-label="Edit packing item">✏️</button><button class="icon-btn" data-delete-pack="${i.id}" aria-label="Delete packing item">🗑️</button></div>
+    </div>`).join('') : '<div class="empty">Everything is packed. Kayla may actually be ahead of schedule. ✨</div>';
+    $('packedSummary').textContent = `Already packed (${packed.length})`;
+    $('packedList').innerHTML = packed.length ? packed.map(i => `<div class="packed-item"><div class="packing-name">${escapeHtml(i.name)}</div><button class="btn soft small" data-unpack-item="${i.id}">Put back</button></div>`).join('') : '<div class="empty">Nothing packed yet.</div>';
+    $('packedDrawer').style.display = packed.length ? 'block' : 'none';
+    document.querySelectorAll('[data-pack-item]').forEach(b => b.onclick = () => { const item=state.packing.find(i=>i.id===b.dataset.packItem); item.packed=true; saveState(`${item.name} packed 🎒`); });
+    document.querySelectorAll('[data-unpack-item]').forEach(b => b.onclick = () => { const item=state.packing.find(i=>i.id===b.dataset.unpackItem); item.packed=false; saveState(`${item.name} returned to the list`); });
+    document.querySelectorAll('[data-edit-pack]').forEach(b => b.onclick = () => openPackingForm(b.dataset.editPack));
+    document.querySelectorAll('[data-delete-pack]').forEach(b => b.onclick = () => deletePacking(b.dataset.deletePack));
+  }
+
   function renderBudget() {
-    const known = state.expenses.filter(e => e.amount != null && e.amount !== '').reduce((s,e)=>s+Number(e.amount),0);
-    const kayla = state.expenses.filter(e => e.payer==='Kayla' && e.amount != null && e.amount !== '').reduce((s,e)=>s+Number(e.amount),0);
-    const matt = state.expenses.filter(e => e.payer==='Matt' && e.amount != null && e.amount !== '').reduce((s,e)=>s+Number(e.amount),0);
-    const tbd = state.expenses.filter(e => e.amount == null || e.amount === '').length;
+    let known = 0, kayla = 0, matt = 0, tbd = 0;
+    state.expenses.forEach(e => {
+      const shares = expenseShares(e);
+      if (shares.total == null) { tbd++; return; }
+      known += shares.total;
+      if (shares.kayla == null || shares.matt == null) { tbd++; return; }
+      kayla += shares.kayla;
+      matt += shares.matt;
+    });
     $('totalSpent').textContent = money(known);
     $('kaylaTotal').textContent = money(kayla);
     $('mattTotal').textContent = money(matt);
@@ -624,9 +784,17 @@
     const sorted = [...state.expenses].sort((a,b) => (a.amount!=null)-(b.amount!=null) || a.name.localeCompare(b.name));
     $('expenseList').innerHTML = sorted.length ? sorted.map(e => {
       const task = e.taskId ? state.tasks.find(t => t.id === e.taskId) : null;
+      const shares = expenseShares(e);
+      let payerText = 'Paid by Kayla 👑';
+      let payerClass = 'kayla';
+      if (e.payer === 'Matt') { payerText = 'Paid by Matt 🙄'; payerClass = 'matt'; }
+      if (e.payer === 'Both') {
+        payerClass = 'both';
+        payerText = shares.kayla == null ? 'Split payment · amounts not finished' : `Split · Kayla ${money(shares.kayla)} · Matt ${money(shares.matt)}`;
+      }
       return `<div class="expense">
-        <div><div class="expense-name">${escapeHtml(e.name)}</div><div class="payer ${e.payer==='Matt'?'matt':'kayla'}">${e.payer==='Matt'?'Paid by Matt 🙄':'Paid by Kayla 👑'}</div>${e.date?`<div class="linked">📅 ${escapeHtml(prettyDate(e.date))}</div>`:''}${task?`<div class="linked">🔗 Linked to task: ${escapeHtml(task.name)}</div>`:''}${e.notes?`<div class="linked">${escapeHtml(e.notes)}</div>`:''}</div>
-        <div><div class="expense-amount ${e.amount==null||e.amount===''?'tbd':''}">${e.amount==null||e.amount===''?'TBD':money(e.amount)}</div><div style="text-align:right"><button class="icon-btn" data-edit-expense="${e.id}">✏️</button><button class="icon-btn" data-delete-expense="${e.id}">🗑️</button></div></div>
+        <div><div class="expense-name">${escapeHtml(e.name)}</div><div class="payer ${payerClass}">${escapeHtml(payerText)}</div>${e.date?`<div class="linked">📅 ${escapeHtml(prettyDate(e.date))}</div>`:''}${task?`<div class="linked">🔗 Linked to task: ${escapeHtml(task.name)}</div>`:''}${e.notes?`<div class="linked">${escapeHtml(e.notes)}</div>`:''}</div>
+        <div><div class="expense-amount ${shares.total==null?'tbd':''}">${shares.total==null?'TBD':money(shares.total)}</div><div style="text-align:right"><button class="icon-btn" data-edit-expense="${e.id}">✏️</button><button class="icon-btn" data-delete-expense="${e.id}">🗑️</button></div></div>
       </div>`;
     }).join('') : '<div class="empty">No costs yet.</div>';
     document.querySelectorAll('[data-edit-expense]').forEach(b => b.onclick = () => openExpenseForm(b.dataset.editExpense));
@@ -634,9 +802,13 @@
   }
 
   function renderPrintReport() {
-    const known = state.expenses.filter(e => e.amount != null && e.amount !== '').reduce((s,e)=>s+Number(e.amount),0);
-    const kayla = state.expenses.filter(e => e.payer==='Kayla' && e.amount != null && e.amount !== '').reduce((s,e)=>s+Number(e.amount),0);
-    const matt = state.expenses.filter(e => e.payer==='Matt' && e.amount != null && e.amount !== '').reduce((s,e)=>s+Number(e.amount),0);
+    let known = 0, kayla = 0, matt = 0;
+    state.expenses.forEach(e => {
+      const shares = expenseShares(e);
+      if (shares.total != null) known += shares.total;
+      if (shares.kayla != null) kayla += shares.kayla;
+      if (shares.matt != null) matt += shares.matt;
+    });
     const done = state.tasks.filter(t=>t.done).length;
     $('printReport').innerHTML = `
       <div class="print-title"><h1>Lylliana's Sweet 16 Planner</h1><p>Birthday: Wednesday, August 5, 2026 · Party: Friday, August 7, 2026</p></div>
@@ -647,11 +819,12 @@
         <div class="print-stat"><small>Tasks done</small><strong>${done} / ${state.tasks.length}</strong></div>
       </div>
       <div class="print-section"><h2>To-do list</h2><table class="print-table"><thead><tr><th>Done</th><th>Task</th><th>Date / time</th><th>Notes</th></tr></thead><tbody>${state.tasks.map(t=>`<tr><td>${t.done?'✓':''}</td><td class="${t.done?'print-done':''}">${escapeHtml(t.name)}</td><td>${t.date?escapeHtml(prettyDate(t.date, true)):'Not set'}${t.time?' · '+escapeHtml(formatTime(t.time)):''}</td><td>${escapeHtml(t.notes||'')}</td></tr>`).join('')}</tbody></table></div>
-      <div class="print-section"><h2>Budget</h2><table class="print-table"><thead><tr><th>Cost</th><th>Amount</th><th>Paid by</th><th>Date</th><th>Notes</th></tr></thead><tbody>${state.expenses.map(e=>`<tr><td>${escapeHtml(e.name)}</td><td>${e.amount==null||e.amount===''?'TBD':money(e.amount)}</td><td>${escapeHtml(e.payer==='Matt'?'Matt 🙄':'Kayla')}</td><td>${e.date?escapeHtml(prettyDate(e.date, true)):''}</td><td>${escapeHtml(e.notes||'')}</td></tr>`).join('')}</tbody></table></div>
+      <div class="print-section"><h2>Budget</h2><table class="print-table"><thead><tr><th>Cost</th><th>Total</th><th>Kayla</th><th>Matt</th><th>Date</th><th>Notes</th></tr></thead><tbody>${state.expenses.map(e=>{ const s=expenseShares(e); return `<tr><td>${escapeHtml(e.name)}</td><td>${s.total==null?'TBD':money(s.total)}</td><td>${s.kayla==null?'TBD':money(s.kayla)}</td><td>${s.matt==null?'TBD':money(s.matt)}</td><td>${e.date?escapeHtml(prettyDate(e.date, true)):''}</td><td>${escapeHtml(e.notes||'')}</td></tr>`; }).join('')}</tbody></table></div>
+      <div class="print-section"><h2>Packing for Friday</h2><table class="print-table"><thead><tr><th>Packed</th><th>Item</th></tr></thead><tbody>${state.packing.map(i=>`<tr><td>${i.packed?'✓':''}</td><td class="${i.packed?'print-done':''}">${escapeHtml(i.name)}</td></tr>`).join('')}</tbody></table></div>
       <div class="print-footer">Generated from Kayla's local Sweet 16 planner.</div>`;
   }
 
-  function render() { renderCountdown(); renderCalendar(); renderTasks(); renderBudget(); renderPrintReport(); }
+  function render() { renderCountdown(); renderCalendar(); renderTasks(); renderPacking(); renderBudget(); renderPrintReport(); updateTaskSplitPreview(); updateExpenseSplitPreview(); }
 
   function formatTime(value) {
     if (!value) return '';
@@ -659,9 +832,42 @@
     return new Intl.DateTimeFormat('en-US',{hour:'numeric',minute:'2-digit'}).format(new Date(2026,7,3,h,m));
   }
 
+  function updateTaskSplitPreview() {
+    const box = $('taskSplitPreview'); if (!box) return;
+    const total = $('taskCost').value === '' ? null : Number($('taskCost').value);
+    const kayla = $('taskKaylaAmount').value === '' ? null : Number($('taskKaylaAmount').value);
+    if (taskPayer !== 'Both' || total == null || kayla == null) { box.innerHTML = `Enter the total and Kayla's amount. Matt's remainder will calculate automatically.`; return; }
+    if (kayla > total) { box.innerHTML = `Kayla's amount cannot be higher than the total.`; return; }
+    box.innerHTML = `Kayla: <strong>${money(kayla)}</strong> &nbsp;·&nbsp; Matt: <strong>${money(total-kayla)}</strong>`;
+  }
+
+  function updateExpenseSplitPreview() {
+    const box = $('expenseSplitPreview'); if (!box) return;
+    const total = $('expenseAmount').value === '' ? null : Number($('expenseAmount').value);
+    const kayla = $('expenseKaylaAmount').value === '' ? null : Number($('expenseKaylaAmount').value);
+    if (expensePayer !== 'Both' || total == null || kayla == null) { box.innerHTML = `Enter the total and Kayla's amount. Matt's remainder will calculate automatically.`; return; }
+    if (kayla > total) { box.innerHTML = `Kayla's amount cannot be higher than the total.`; return; }
+    box.innerHTML = `Kayla: <strong>${money(kayla)}</strong> &nbsp;·&nbsp; Matt: <strong>${money(total-kayla)}</strong>`;
+  }
+
+  function setTaskPayer(value) {
+    taskPayer = value;
+    setToggle('.task-payer', value);
+    $('taskSplitFields').style.display = value === 'Both' ? 'block' : 'none';
+    updateTaskSplitPreview();
+  }
+
+  function setExpensePayer(value) {
+    expensePayer = value;
+    setToggle('.expense-payer', value);
+    $('expenseSplitFields').style.display = value === 'Both' ? 'block' : 'none';
+    updateExpenseSplitPreview();
+  }
+
   function resetTaskForm() {
     $('taskForm').reset(); $('taskEditId').value=''; $('taskBudgetFields').style.display='none';
-    taskPayer='Kayla'; setToggle('.task-payer','Kayla');
+    $('taskSplitFields').style.display='none'; $('taskKaylaAmount').value='';
+    setTaskPayer('Kayla');
   }
 
   function openTaskForm(id='') {
@@ -672,7 +878,7 @@
       if (t.expenseId) {
         const e=state.expenses.find(x=>x.id===t.expenseId);
         $('taskAddBudget').checked=true; $('taskBudgetFields').style.display='block';
-        if(e){$('taskCost').value=e.amount??''; taskPayer=e.payer; setToggle('.task-payer',taskPayer);}
+        if(e){ $('taskCost').value=e.amount??''; $('taskKaylaAmount').value=e.kaylaAmount??''; setTaskPayer(e.payer); }
       }
     }
     $('taskFormPanel').classList.add('open');
@@ -681,13 +887,24 @@
 
   function closeTaskForm() { $('taskFormPanel').classList.remove('open'); resetTaskForm(); }
 
-  function resetExpenseForm() { $('expenseForm').reset(); $('expenseEditId').value=''; expensePayer='Kayla'; setToggle('.expense-payer','Kayla'); }
+  function resetExpenseForm() {
+    $('expenseForm').reset(); $('expenseEditId').value=''; $('expenseKaylaAmount').value='';
+    setExpensePayer('Kayla');
+  }
   function openExpenseForm(id='') {
     resetExpenseForm();
-    if(id){ const e=state.expenses.find(x=>x.id===id); if(!e)return; $('expenseEditId').value=e.id; $('expenseName').value=e.name; $('expenseAmount').value=e.amount??''; $('expenseDate').value=e.date||''; $('expenseNotes').value=e.notes||''; expensePayer=e.payer; setToggle('.expense-payer',expensePayer); }
+    if(id){ const e=state.expenses.find(x=>x.id===id); if(!e)return; $('expenseEditId').value=e.id; $('expenseName').value=e.name; $('expenseAmount').value=e.amount??''; $('expenseKaylaAmount').value=e.kaylaAmount??''; $('expenseDate').value=e.date||''; $('expenseNotes').value=e.notes||''; setExpensePayer(e.payer); }
     $('expenseFormPanel').classList.add('open'); setTimeout(()=>$('expenseName').focus(),50);
   }
   function closeExpenseForm(){ $('expenseFormPanel').classList.remove('open'); resetExpenseForm(); }
+
+  function resetPackingForm() { $('packingForm').reset(); $('packingEditId').value=''; }
+  function openPackingForm(id='') {
+    resetPackingForm();
+    if (id) { const item=state.packing.find(i=>i.id===id); if(!item)return; $('packingEditId').value=item.id; $('packingName').value=item.name; }
+    $('packingFormPanel').classList.add('open'); setTimeout(()=>$('packingName').focus(),50);
+  }
+  function closePackingForm() { $('packingFormPanel').classList.remove('open'); resetPackingForm(); }
 
   function setToggle(selector,value){ document.querySelectorAll(selector).forEach(b=>b.classList.toggle('active',b.dataset.value===value)); }
 
@@ -703,6 +920,10 @@
     if(e?.taskId){ const t=state.tasks.find(x=>x.id===e.taskId); if(t) t.expenseId=null; }
     state.expenses=state.expenses.filter(x=>x.id!==id); saveState('Cost deleted');
   }
+  function deletePacking(id) {
+    if(!confirm('Delete this packing item?')) return;
+    state.packing=state.packing.filter(i=>i.id!==id); saveState('Packing item deleted');
+  }
 
   $('taskForm').addEventListener('submit', e => {
     e.preventDefault();
@@ -712,9 +933,12 @@
     if(!id) state.tasks.push(task);
 
     if($('taskAddBudget').checked){
+      const amount = $('taskCost').value===''?null:Number($('taskCost').value);
+      const kaylaAmount = $('taskKaylaAmount').value===''?null:Number($('taskKaylaAmount').value);
+      if (taskPayer === 'Both' && amount != null && kaylaAmount != null && kaylaAmount > amount) { alert("Kayla's amount cannot be higher than the total cost."); return; }
       let exp=task.expenseId?state.expenses.find(x=>x.id===task.expenseId):null;
       if(!exp){ exp={id:cryptoId(),taskId:task.id,date:'',notes:'Added from the to-do list'}; state.expenses.push(exp); task.expenseId=exp.id; }
-      Object.assign(exp,{name:task.name,amount:$('taskCost').value===''?null:Number($('taskCost').value),payer:taskPayer});
+      Object.assign(exp,{name:task.name,amount,payer:taskPayer,kaylaAmount:taskPayer==='Both'?kaylaAmount:null});
     } else if(task.expenseId){
       const exp=state.expenses.find(x=>x.id===task.expenseId); if(exp) exp.taskId=null;
       task.expenseId=null;
@@ -725,17 +949,33 @@
   $('expenseForm').addEventListener('submit', e=>{
     e.preventDefault();
     const id=$('expenseEditId').value;
+    const amount=$('expenseAmount').value===''?null:Number($('expenseAmount').value);
+    const kaylaAmount=$('expenseKaylaAmount').value===''?null:Number($('expenseKaylaAmount').value);
+    if (expensePayer === 'Both' && amount != null && kaylaAmount != null && kaylaAmount > amount) { alert("Kayla's amount cannot be higher than the total cost."); return; }
     let exp=id?state.expenses.find(x=>x.id===id):{id:cryptoId(),taskId:null};
-    Object.assign(exp,{name:$('expenseName').value.trim(),amount:$('expenseAmount').value===''?null:Number($('expenseAmount').value),payer:expensePayer,date:$('expenseDate').value,notes:$('expenseNotes').value.trim()});
+    Object.assign(exp,{name:$('expenseName').value.trim(),amount,payer:expensePayer,kaylaAmount:expensePayer==='Both'?kaylaAmount:null,date:$('expenseDate').value,notes:$('expenseNotes').value.trim()});
     if(!id) state.expenses.push(exp);
     closeExpenseForm(); saveState(id?'Cost updated':'Cost added');
   });
 
-  document.querySelectorAll('.task-payer').forEach(b=>b.onclick=()=>{taskPayer=b.dataset.value;setToggle('.task-payer',taskPayer);});
-  document.querySelectorAll('.expense-payer').forEach(b=>b.onclick=()=>{expensePayer=b.dataset.value;setToggle('.expense-payer',expensePayer);});
+  $('packingForm').addEventListener('submit', e=>{
+    e.preventDefault();
+    const id=$('packingEditId').value;
+    if(id){ const item=state.packing.find(i=>i.id===id); item.name=$('packingName').value.trim(); }
+    else state.packing.push({id:cryptoId(),name:$('packingName').value.trim(),packed:false});
+    closePackingForm(); saveState(id?'Packing item updated':'Packing item added');
+  });
+
+  document.querySelectorAll('.task-payer').forEach(b=>b.onclick=()=>setTaskPayer(b.dataset.value));
+  document.querySelectorAll('.expense-payer').forEach(b=>b.onclick=()=>setExpensePayer(b.dataset.value));
+  $('taskCost').addEventListener('input', updateTaskSplitPreview);
+  $('taskKaylaAmount').addEventListener('input', updateTaskSplitPreview);
+  $('expenseAmount').addEventListener('input', updateExpenseSplitPreview);
+  $('expenseKaylaAmount').addEventListener('input', updateExpenseSplitPreview);
   $('taskAddBudget').onchange=()=>{$('taskBudgetFields').style.display=$('taskAddBudget').checked?'block':'none';};
   $('showTaskForm').onclick=()=>openTaskForm(); $('cancelTask').onclick=closeTaskForm;
   $('showExpenseForm').onclick=()=>openExpenseForm(); $('cancelExpense').onclick=closeExpenseForm;
+  $('showPackingForm').onclick=()=>openPackingForm(); $('cancelPacking').onclick=closePackingForm;
   $('clearDayFilter').onclick=()=>{selectedDay='';renderCalendar();renderTasks();};
 
   document.querySelectorAll('.nav-btn').forEach(btn=>btn.onclick=()=>{
@@ -752,8 +992,12 @@
   $('restoreBtn').onclick=()=>$('restoreInput').click();
   $('restoreInput').onchange=async e=>{
     const file=e.target.files[0]; if(!file)return;
-    try{ const data=JSON.parse(await file.text()); if(!Array.isArray(data.tasks)||!Array.isArray(data.expenses))throw new Error(); state=data; saveState('Backup restored ✅'); }
-    catch(err){ alert('That backup file could not be read.'); }
+    try{
+      const data=JSON.parse(await file.text());
+      if(!Array.isArray(data.tasks)||!Array.isArray(data.expenses))throw new Error();
+      state={tasks:data.tasks,expenses:data.expenses.map(normalizeExpense),packing:Array.isArray(data.packing)?data.packing:defaultPacking};
+      saveState('Backup restored ✅');
+    } catch(err){ alert('That backup file could not be read.'); }
     e.target.value='';
   };
 
